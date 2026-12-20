@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Meta do notebook | Anime & Free Fire</title>
+<style>
+:root{--bg:#050d08;--panel:#101c14;--line:#285638;--white:#f2fff5;--muted:#b8d0bf;--soft:#173321}
+*{box-sizing:border-box}
+body{margin:0;color:var(--white);font-family:Arial,Helvetica,sans-serif;background-color:var(--bg);
+ background-image:radial-gradient(ellipse at 80% 5%,#174d2b 0,transparent 38%),repeating-linear-gradient(135deg,transparent 0 38px,#42ff7b0a 39px 40px)}
+main{width:min(740px,92%);margin:24px auto 46px}
+.panel{position:relative;overflow:hidden;background:linear-gradient(145deg,#1a1a1a,#101010);border:1px solid #347348;border-radius:20px;padding:23px;margin-bottom:18px;box-shadow:0 14px 38px #0009}
+.hero:after{content:"";position:absolute;right:-26px;top:22px;width:150px;height:190px;opacity:.13;background:repeating-linear-gradient(155deg,transparent 0 8px,#fff 9px 11px);clip-path:polygon(50% 0,100% 28%,82% 100%,18% 100%,0 28%)}
+.manga{display:flex;align-items:center;gap:12px}
+.manga-mark{width:62px;height:62px;flex:none;border:2px solid white;border-radius:50%;display:grid;place-items:center;font-size:28px;font-weight:900;background:radial-gradient(circle,#237a3d 0 25%,#07150b 27% 100%);box-shadow:4px 4px 0 #36a852}
+.tag{display:inline-block;background:#baffc8;color:#06210d;border-radius:4px;padding:7px 10px;font-size:11px;font-weight:900;letter-spacing:1px}
+h1{font-size:clamp(27px,7vw,41px);line-height:1.04;margin:17px 0 10px;text-transform:uppercase}
+h2{font-size:22px;margin:0 0 12px;text-transform:uppercase;letter-spacing:.4px}
+p{color:var(--muted);line-height:1.55}
+.white{color:#fff}
+.goalrow{display:flex;justify-content:space-between;gap:10px;font-weight:bold;margin:20px 0 9px}
+.track{height:14px;background:#193321;border:1px solid #347348;border-radius:20px;overflow:hidden}
+.track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#16853a,#79ff9b)}
+.small{font-size:12px;color:#aaa;margin-top:8px}
+.thanks{border-left:3px solid #55e879;padding:8px 0 8px 14px;margin-top:18px}
+.btn{width:100%;padding:15px;border:1px solid #65f28a;border-radius:8px;background:linear-gradient(90deg,#16853a,#73ef91);color:#041008;font-size:15px;font-weight:900;letter-spacing:.5px;cursor:pointer}
+.btn:active{transform:scale(.99)}
+.btn.secondary{margin-top:12px;background:#102417;color:#dfffe6}
+.sens-panel{display:none;margin-top:16px}
+.sens-panel.open{display:block}
+label{display:block;font-size:13px;color:#ddd;margin:12px 0 7px}
+select,input{width:100%;padding:13px;border-radius:8px;border:1px solid #347348;background:#07130b;color:white;font-size:15px}
+.device-note{font-size:12px;color:#aaa;margin:8px 0 12px}
+.sens-list{border:1px solid #285638;border-radius:10px;padding:0 13px;background:#0b160e}
+.sensi{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #203c29}
+.sensi:last-child{border-bottom:0}
+.val{background:#baffc8;color:#06210d;font-weight:900;border-radius:5px;padding:6px 10px;min-width:48px;text-align:center}
+.group{font-size:13px;font-weight:900;letter-spacing:1px;margin:18px 0 8px;color:white}
+footer{text-align:center;color:#999;font-size:12px;padding:10px}
+@media(max-width:430px){.panel{padding:18px}.manga-mark{width:52px;height:52px}}
+</style>
+</head>
+<body>
+<main>
+<section class="panel hero">
+<div class="manga">
+ <div class="manga-mark" aria-hidden="true">影</div>
+ <div><span class="tag">PROJETO • META DO NOTEBOOK</span><div class="small">ESTÉTICA MANGÁ • PRETO & VERDE</div></div>
+</div>
+<h1>Me ajuda a chegar no meu <span class="white">notebook!</span></h1>
+<p>Minha meta é juntar <strong class="white">R$ 300,00</strong> para ajudar a conquistar meu primeiro notebook. 💻</p>
+<div class="goalrow"><span> META: R$ 300,00</span><span>0%</span></div>
+<div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="300" aria-valuenow="0"><span></span></div>
+<div class="small">Meta inicial: R$ 0,00 de R$ 300,00</div>
+<div class="thanks">
+<strong class="white">Sua presença já fortalece muito! 🖤</strong>
+<p style="margin:7px 0 0">Se conseguir ajudar, agradeço de coração! Se não tiver condições, não tem problema. Participar das lives, se inscrever, deixar o like e compartilhar já me ajuda demais. Obrigado pelo apoio! 🤍</p>
+</div>
+</section>
+
+<section class="panel">
+<h2>💚 Apoie pelo PIX</h2>
+<p>Se quiser contribuir com qualquer valor para a meta do notebook, use a chave Pix abaixo. Muito obrigado pelo apoio!</p>
+<div class="sens-list" style="padding:14px;margin:14px 0;overflow-wrap:anywhere">
+  <div class="small" style="margin:0 0 8px">CHAVE PIX (ALEATÓRIA)</div>
+  <strong id="pixKey" style="color:#baffc8;font-size:14px">ba00732a-b5fe-4fc2-aed9-a917a5b15df3</strong>
+</div>
+<button class="btn" type="button" onclick="copyPix()">📋 COPIAR CHAVE PIX</button>
+<p id="pixStatus" class="small" role="status" aria-live="polite">Depois de copiar, abra o aplicativo do seu banco e escolha Pix.</p>
+</section>
+
+<section class="panel">
+<h2>⚡ Sensibilidade Free Fire</h2>
+<p>Escolha o modelo do seu celular para ver uma sugestão de configuração. Tem vários modelos populares; se o seu não estiver na lista, use um perfil parecido como ponto de partida.</p>
+<button class="btn" id="toggle" aria-expanded="false" onclick="toggleSens()">＋ VER SENSIBILIDADES POR CELULAR</button>
+<div class="sens-panel" id="sensPanel">
+ <label for="device">Selecione seu celular</label>
+ <select id="device" onchange="showProfile()">
+  <optgroup label="Samsung Galaxy S">
+   <option value="s20fe">Galaxy S20 FE</option><option value="s21">Galaxy S21 / S21 FE</option><option value="s22">Galaxy S22</option><option value="s23">Galaxy S23 / S23 FE</option><option value="s24">Galaxy S24</option>
+  </optgroup>
+  <optgroup label="Samsung Galaxy A e M">
+   <option value="a05">Galaxy A05 / A05s</option><option value="a12">Galaxy A12</option><option value="a14">Galaxy A14</option><option value="a15">Galaxy A15</option><option value="a22">Galaxy A22</option><option value="a32">Galaxy A32</option><option value="a34">Galaxy A34</option><option value="a35">Galaxy A35</option><option value="a50">Galaxy A50 / A51</option><option value="a52">Galaxy A52 / A52s</option><option value="a54">Galaxy A54</option><option value="a55">Galaxy A55</option><option value="a7">Galaxy A7 (2017/2018)</option><option value="j7">Galaxy J7</option><option value="m14">Galaxy M14</option><option value="m54">Galaxy M54</option>
+  </optgroup>
+  <optgroup label="Motorola">
+   <option value="g">Moto G (G20/G30/G60)</option><option value="g84">Moto G84</option><option value="edge">Motorola Edge 30 / 40</option>
+  </optgroup>
+  <optgroup label="Xiaomi / Redmi / POCO">
+   <option value="redmi9">Redmi 9 / 9A</option><option value="redmi10">Redmi 10 / 10C</option><option value="redmi12">Redmi 12 / 13C</option><option value="note10">Redmi Note 10</option><option value="note11">Redmi Note 11</option><option value="note12">Redmi Note 12</option><option value="note13">Redmi Note 13</option><option value="poco">POCO X3 / X4 / X5</option><option value="pocox6">POCO X6 / X6 Pro</option>
+  </optgroup>
+  <optgroup label="Apple iPhone">
+   <option value="iphone8">iPhone 8 / SE</option><option value="iphone11">iPhone 11 / 12</option><option value="iphone13">iPhone 13 / 14</option><option value="iphone15">iPhone 15 / 16</option>
+  </optgroup>
+  <option value="other">Outro celular / modelo parecido</option>
+ </select>
+ <div class="device-note" id="deviceNote">Sugestão inicial para testar no treinamento. Os valores não são oficiais nem garantem capa.</div>
+ <div class="group">SENSIBILIDADE</div>
+ <div class="sens-list" id="sensList" aria-live="polite"></div>
+ <div class="group">CONTROLES SUGERIDOS</div>
+ <div class="sens-list" id="controlList"></div>
+ <p class="small">Importante: não existe uma configuração perfeita para todos os aparelhos ou jogadores. Tela, taxa de atualização, versão do jogo e preferência pessoal mudam a sensação da mira. Ajuste gradualmente no treinamento.</p>
+</div>
+</section>
+<footer>OBRIGADO PELO APOIO • PRETO & VERDE • 🖤🤍</footer>
+</main>
+<script>
+const profiles = {
+ s20fe:[192,186,180,172,105,150],s21:[190,185,178,170,105,150],s22:[188,183,176,168,100,148],s23:[185,180,174,165,98,145],s24:[183,178,172,163,95,145],
+ a05:[198,190,184,175,110,155],a12:[198,190,184,175,110,155],a14:[196,190,184,174,108,155],a15:[195,188,182,172,105,152],a22:[194,188,182,172,105,152],a32:[192,186,180,170,105,150],a34:[190,184,178,168,100,148],a35:[188,183,176,166,100,148],a50:[195,188,182,172,108,152],a52:[190,185,178,168,102,148],a54:[188,183,176,166,100,148],a55:[186,181,174,164,98,145],a7:[198,190,184,176,112,158],j7:[198,190,184,176,112,158],m14:[194,188,182,172,105,152],m54:[188,182,176,166,100,148],
+ g:[195,188,182,172,108,152],g84:[190,184,178,168,102,148],edge:[186,180,174,164,98,145],
+ redmi9:[198,190,184,176,112,158],redmi10:[196,190,184,174,110,155],redmi12:[194,188,182,172,105,152],note10:[192,186,180,170,105,150],note11:[190,185,178,168,102,148],note12:[188,183,176,166,100,148],note13:[186,181,174,164,98,145],poco:[188,183,176,166,100,148],pocox6:[184,178,172,162,95,142],
+ iphone8:[190,184,178,168,105,148],iphone11:[186,180,174,164,100,145],iphone13:[183,178,172,162,98,142],iphone15:[180,175,168,158,95,140],other:[190,185,178,168,105,150]
+};
+function renderRows(id,items){document.getElementById(id).innerHTML=items.map(([n,v])=>`<div class="sensi"><span>${n}</span><span class="val">${v}</span></div>`).join('')}
+function showProfile(){
+ const key=document.getElementById('device').value, v=profiles[key]||profiles.other;
+ renderRows('sensList',[['Geral',v[0]],['Ponto vermelho',v[1]],['Mira 2x',v[2]],['Mira 4x',v[3]],['Mira AWM',v[4]],['Olhadinha',v[5]]]);
+ renderRows('controlList',[['Precisão da mira','Padrão'],['Botão de tiro','45–50%'],['Gráficos','Suave'],['Alto FPS','Ativar se disponível']]);
+}
+function copyPix(){
+ const key=document.getElementById('pixKey').textContent.trim();
+ const status=document.getElementById('pixStatus');
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(key).then(()=>{status.textContent='Chave Pix copiada! 💚';}).catch(()=>{status.textContent='Não foi possível copiar automaticamente. Selecione e copie a chave acima.';});
+ }else{
+  const range=document.createRange();range.selectNodeContents(document.getElementById('pixKey'));
+  const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+  status.textContent='Selecione a chave acima e escolha Copiar.';
+ }
+}
+function toggleSens(){
+ const p=document.getElementById('sensPanel'),b=document.getElementById('toggle'),open=!p.classList.contains('open');
+ p.classList.toggle('open',open);b.setAttribute('aria-expanded',String(open));
+ b.textContent=open?'− FECHAR SENSIBILIDADES':'＋ VER SENSIBILIDADES POR CELULAR';
+ if(open)showProfile();
+}
+</script>
+</body>
+</html>
